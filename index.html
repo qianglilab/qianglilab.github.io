@@ -13,76 +13,7 @@
        LI LABORATORY HOMEPAGE
        ===================================================== */
 
-    /* HEADER */
-
-    .site-header {
-      background: #319be8 !important;
-      color: #ffffff !important;
-      min-height: 153px;
-      padding: 25px 3.5% 24px !important;
-      display: flex !important;
-      flex-direction: column !important;
-      justify-content: space-between;
-      box-sizing: border-box;
-    }
-
-    .site-header .brand {
-      display: flex !important;
-      flex-direction: row !important;
-      justify-content: space-between !important;
-      align-items: center !important;
-      width: 100%;
-      gap: 20px;
-    }
-
-    .site-header .brand-name {
-      color: #ffffff !important;
-      font-size: 27px;
-      font-weight: 700;
-      text-decoration: none;
-      line-height: 1.2;
-    }
-
-    .site-header .cwru-logo {
-      display: block;
-      width: 400px;
-      max-width: 100%;
-      height: auto;
-      filter: none !important;
-    }
-
-    .site-header .site-nav {
-      display: flex !important;
-      flex-direction: row !important;
-      align-items: center;
-      justify-content: flex-start !important;
-      align-self: stretch !important;
-      width: 100% !important;
-      flex-wrap: wrap;
-      gap: 27px;
-      margin-top: 24px;
-      margin-left: 0 !important;
-      padding: 0 !important;
-      text-align: left !important;
-    }
-
-    .site-header .site-nav a {
-      color: #ffffff !important;
-      text-decoration: none;
-      font-weight: 700;
-      padding-bottom: 8px;
-      margin-left: 0;
-    }
-
-    .site-header .site-nav a:hover {
-      color: #dcecff !important;
-    }
-
-    .site-header .site-nav a[aria-current="page"] {
-      border-bottom: 2px solid #ffffff;
-    }
-
-    /* MAIN CONTENT */
+    /* ---------- MAIN CONTENT ---------- */
 
     .home-main {
       width: 100%;
@@ -95,11 +26,11 @@
       box-sizing: border-box;
     }
 
-    /* HERO */
+    /* ---------- HERO ---------- */
 
     .home-hero {
       display: grid;
-      grid-template-columns: 0.85fr 1.15fr;
+      grid-template-columns: 1.05fr 0.95fr;
       align-items: center;
       gap: 2.5rem;
       padding: 2.8rem 0 2.4rem;
@@ -118,14 +49,13 @@
     .home-hero-image img {
       display: block;
       width: 100%;
-      height: auto;
-      max-height: 480px;
+      height: 330px;
       object-fit: contain;
       object-position: center;
       border-radius: 10px;
     }
 
-    /* GENERAL SECTIONS */
+    /* ---------- SECTION SPACING ---------- */
 
     .home-section {
       padding: 1.8rem 0;
@@ -141,7 +71,7 @@
       margin: 0 0 1.4rem;
     }
 
-    /* SCIENTIFIC PROGRAMS */
+    /* ---------- SCIENTIFIC PROGRAMS ---------- */
 
     .program-grid {
       display: grid;
@@ -168,7 +98,7 @@
       margin: 0;
     }
 
-    /* FEATURED PUBLICATIONS */
+    /* ---------- FEATURED PUBLICATIONS ---------- */
 
     .publication-grid {
       display: grid;
@@ -225,63 +155,7 @@
       margin-top: 1.2rem;
     }
 
-    /* SELECTED PUBLICATIONS */
-
-    .selected-publications {
-      margin-top: 2.2rem;
-      padding-top: 1.5rem;
-      border-top: 1px solid #d5e2ef;
-    }
-
-    .selected-publications h3 {
-      margin: 0 0 1rem;
-      font-size: 1.2rem;
-      line-height: 1.4;
-    }
-
-    .selected-publication-list {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-    }
-
-    .selected-publication-list li {
-      padding: 0 0 1rem;
-      margin: 0 0 1rem;
-      border-bottom: 1px solid #dce5ee;
-      line-height: 1.65;
-      font-size: 0.94rem;
-    }
-
-    .selected-publication-list li:last-child {
-      border-bottom: none;
-      margin-bottom: 0;
-    }
-
-    .selected-publication-list strong {
-      color: #183b60;
-    }
-
-    .selected-publication-list em {
-      font-style: italic;
-    }
-
-    .selected-publication-list a {
-      color: #245b8f;
-      font-weight: 700;
-      text-decoration: none;
-    }
-
-    .selected-publication-list a:hover {
-      text-decoration: underline;
-    }
-
-    .selected-publications .all-publications-link {
-      margin-top: 1.4rem;
-      font-weight: 700;
-    }
-
-    /* MEET THE TEAM */
+    /* ---------- MEET THE TEAM ---------- */
 
     .team-section {
       padding: 1.8rem 0;
@@ -296,14 +170,14 @@
       line-height: 1.7;
     }
 
-    /* JOIN OUR LAB AND CONTACT */
+    /* ---------- JOIN OUR LAB ---------- */
 
     .home-cta {
       background: transparent !important;
       padding: 1.5rem 0;
       border: none;
       border-radius: 0;
-      margin: 1rem 0 1.5rem;
+      margin: 1rem 0 2rem;
     }
 
     .home-cta h2 {
@@ -319,13 +193,7 @@
       color: #174f82;
     }
 
-    /* FOOTER */
-
-    .site-footer {
-      margin-top: 2rem;
-    }
-
-    /* TABLET */
+    /* ---------- TABLET ---------- */
 
     @media (max-width: 900px) {
       .program-grid,
@@ -338,36 +206,7 @@
       }
     }
 
-    /* MOBILE */
-
-    @media (max-width: 700px) {
-      .site-header {
-        min-height: auto;
-        padding: 22px 5% 24px !important;
-      }
-
-      .site-header .brand {
-        gap: 15px;
-      }
-
-      .site-header .brand-name {
-        font-size: 23px;
-      }
-
-      .site-header .cwru-logo {
-        width: 220px;
-      }
-
-      .site-header .site-nav {
-        justify-content: flex-start !important;
-        align-self: stretch !important;
-        width: 100% !important;
-        flex-wrap: wrap;
-        gap: 15px 20px;
-        margin-top: 24px;
-        text-align: left !important;
-      }
-    }
+    /* ---------- MOBILE ---------- */
 
     @media (max-width: 600px) {
       .home-hero {
@@ -376,7 +215,7 @@
       }
 
       .home-hero-image img {
-        max-height: none;
+        height: 240px;
       }
 
       .program-grid,
@@ -397,24 +236,22 @@
 
 <body>
 
-  <!-- HEADER -->
+  <!-- HEADER AND NAVIGATION -->
 
   <header class="site-header">
 
-    <div class="brand">
+    <a class="brand" href="index.html">Li Lab</a>
 
-      <a href="index.html" class="brand-name">
-        Li Lab
-      </a>
+    <a class="header-affiliation"
+       href="https://case.edu/medicine/"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Case Western Reserve University School of Medicine">
 
-      <a href="https://case.edu/" target="_blank" rel="noopener">
-        <img
-          class="cwru-logo"
-          src="CWRU_Two-line%20horizontal%20(Primary)%20logo_White.png"
-          alt="Case Western Reserve University">
-      </a>
-
-    </div>
+      <img class="cwru-logo"
+           src="CWRU_Two-line%20horizontal%20(Primary)%20logo_White.png"
+           alt="Case Western Reserve University">
+    </a>
 
     <nav class="site-nav" aria-label="Main navigation">
       <a href="index.html" aria-current="page">HOME</a>
@@ -427,6 +264,7 @@
 
   </header>
 
+
   <!-- MAIN CONTENT -->
 
   <main class="home-main">
@@ -437,14 +275,16 @@
 
       <div class="home-hero-text">
 
-        <h1>Organoid Intelligence for Translational Medicine</h1>
+        <h1>
+          Organoid Intelligence for Translational Medicine
+        </h1>
 
         <p>
-          We integrate human pluripotent stem cell (hPSC)-derived
-          organoids, flexible nanoelectronics, multimodal functional
-          recordings, spatial transcriptomics, and artificial
-          intelligence (AI) to understand human tissue development,
-          uncover disease mechanisms, and advance translational medicine.
+          We integrate human pluripotent stem cell (hPSC)-derived organoids,
+          flexible nanoelectronics, multimodal functional recordings,
+          spatial transcriptomics, and artificial intelligence (AI)
+          to understand human tissue development, uncover disease
+          mechanisms, and advance translational medicine.
         </p>
 
       </div>
@@ -453,11 +293,12 @@
 
         <img
           src="Lab%20graphical%20abstract.png"
-          alt="Li Lab graphical abstract illustrating organoid intelligence, flexible nanoelectronics, multimodal mapping, spatial multi-omics, and AI-driven closed-loop modulation">
+          alt="Li Lab graphical abstract illustrating organoid intelligence for translational medicine">
 
       </div>
 
     </section>
+
 
     <!-- SCIENTIFIC PROGRAMS -->
 
@@ -466,55 +307,71 @@
       <h2>Our Scientific Programs</h2>
 
       <p class="section-intro">
-        Our research integrates organoid engineering, bioelectronics,
-        and disease modeling to develop intelligent human organoid
-        systems that deepen our understanding of human tissue
-        development and functional maturation, uncover disease
-        mechanisms, and advance translational medicine.
+        Our research integrates organoid engineering,
+        bioelectronics, and disease modeling to develop
+        intelligent human organoid systems that deepen our
+        understanding of human tissue development and functional maturation,
+        uncover disease mechanisms, and advance translational medicine.
       </p>
 
       <div class="program-grid">
 
         <article class="program-card">
+
           <h3>Organoid Intelligence and Bioelectronics</h3>
+
           <p>
-            Engineering human stem cell-derived organoids integrated
-            with bioelectronic systems to study tissue development
-            and functional maturation.
+            Engineering human stem cell-derived organoids with integrated
+            bioelectronic systems to study tissue development and
+            functional maturation.
           </p>
+
         </article>
 
+
         <article class="program-card">
+
           <h3>Multimodal Functional Recording and Mapping</h3>
+
           <p>
             Integrating flexible nanoelectronics, multimodal functional
             recordings, and multi-omics profiling to link gene expression
             with cellular activity and function.
           </p>
+
         </article>
 
+
         <article class="program-card">
+
           <h3>Real-Time Human Disease Modeling</h3>
+
           <p>
             Developing human organoid–bioelectronic platforms to
             investigate disease onset and progression in real time,
             particularly in neurodegenerative diseases.
           </p>
+
         </article>
 
+
         <article class="program-card">
+
           <h3>Translational Cyborg Organoid Medicine</h3>
+
           <p>
             Integrating human organoid–bioelectronics models, animal
             studies, and computational approaches to enable closed-loop
-            modulation, evaluate therapeutic strategies, and advance
+            modulation, accelerate therapeutic discovery, and advance
             translational medicine.
           </p>
+
         </article>
 
       </div>
 
     </section>
+
 
     <!-- FEATURED PUBLICATIONS -->
 
@@ -523,9 +380,9 @@
       <h2>Featured Publications</h2>
 
       <p class="section-intro">
-        Selected publications highlighting our advances in organoid
-        engineering, bioelectronics, long-term electrophysiological
-        recording, and spatial transcriptomics.
+        Selected publications highlighting our advances in
+        organoid engineering, bioelectronics, long-term single-unit
+        electrophysiological recording, and spatial transcriptomics.
       </p>
 
       <div class="publication-grid">
@@ -540,11 +397,15 @@
             target="_blank"
             rel="noopener">
 
-            <img src="Science.png" alt="Science publication image">
+            <img
+              src="Science.png"
+              alt="Science publication image">
 
           </a>
 
-          <p class="publication-journal">Science · 2026</p>
+          <p class="publication-journal">
+            Science · 2026
+          </p>
 
           <h3>
             <a
@@ -563,6 +424,7 @@
 
         </article>
 
+
         <!-- NATURE 2025 -->
 
         <article class="publication-card">
@@ -573,11 +435,15 @@
             target="_blank"
             rel="noopener">
 
-            <img src="Nature%20cover.png" alt="Nature journal cover">
+            <img
+              src="Nature%20cover.png"
+              alt="Nature journal cover">
 
           </a>
 
-          <p class="publication-journal">Nature · 2025</p>
+          <p class="publication-journal">
+            Nature · 2025
+          </p>
 
           <h3>
             <a
@@ -596,6 +462,7 @@
 
         </article>
 
+
         <!-- CELL 2023 -->
 
         <article class="publication-card">
@@ -606,11 +473,15 @@
             target="_blank"
             rel="noopener">
 
-            <img src="Cell%20cover.jpg" alt="Cell journal cover">
+            <img
+              src="Cell%20cover.jpg"
+              alt="Cell journal cover">
 
           </a>
 
-          <p class="publication-journal">Cell · 2023</p>
+          <p class="publication-journal">
+            Cell · 2023
+          </p>
 
           <h3>
             <a
@@ -629,6 +500,7 @@
 
         </article>
 
+
         <!-- ADVANCED MATERIALS 2022 -->
 
         <article class="publication-card">
@@ -645,16 +517,18 @@
 
           </a>
 
-          <p class="publication-journal">Advanced Materials · 2022</p>
+          <p class="publication-journal">
+            Advanced Materials · 2022
+          </p>
 
           <h3>
             <a
               href="https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.202106829"
               target="_blank"
               rel="noopener">
-              Stretchable mesh nanoelectronics for three-dimensional
-              single-cell chronic electrophysiology from developing
-              brain organoids
+              Stretchable mesh nanoelectronics for
+              three-dimensional single-cell chronic
+              electrophysiology from developing brain organoids
             </a>
           </h3>
 
@@ -667,100 +541,6 @@
 
       </div>
 
-      <!-- FIVE ADDITIONAL SELECTED PUBLICATIONS -->
-
-      <div class="selected-publications">
-
-        <h3>Selected Recent Publications</h3>
-
-        <ol class="selected-publication-list">
-
-          <li>
-            <strong>Li, Q.</strong>, Lunshof, J. and Liu, J.
-            Toward adaptive cyborg tissues.
-            <a
-              href="https://www.cell.com/trends/biotechnology/abstract/S0167-7799(26)00379-3?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0167779926003793%3Fshowall%3Dtrue"
-              target="_blank"
-              rel="noopener"><em>Trends in Biotechnology</em></a>,
-            September 30, 2026.
-            <a
-              href="https://www.cell.com/trends/biotechnology/abstract/S0167-7799(26)00379-3?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0167779926003793%3Fshowall%3Dtrue"
-              target="_blank"
-              rel="noopener">[Article]</a>
-          </li>
-
-          <li>
-            Lee, J.#, Wang, W.#, <strong>Li, Q.</strong>, Lin, Z., Liu, R.,
-            Tang, Z., Aoyama, J., Lee, R.T., Wang, X. and Liu, J.
-            <em>In situ</em> graphene-seq: spatial transcriptomics and chronic
-            electrophysiological characterization of tissue microenvironments.
-            <a
-              href="https://www.nature.com/articles/s41467-026-73883-7"
-              target="_blank"
-              rel="noopener"><em>Nature Communications</em></a>
-            17, 8382 (2026).
-            <a
-              href="https://www.nature.com/articles/s41467-026-73883-7"
-              target="_blank"
-              rel="noopener">[Article]</a>
-          </li>
-
-          <li>
-            Lin, Z.#, Wang, W.#, Liu, R.#, <strong>Li, Q.</strong>#,
-            Lee, J., Hirschler, C. and Liu, J.
-            Cyborg organoids integrated with stretchable nanoelectronics
-            can be functionally mapped during development.
-            <a
-              href="https://www.nature.com/articles/s41596-025-01147-7#citeas"
-              target="_blank"
-              rel="noopener"><em>Nature Protocols</em></a>
-            (2025).
-            <a
-              href="https://www.nature.com/articles/s41596-025-01147-7#citeas"
-              target="_blank"
-              rel="noopener">[Article]</a>
-          </li>
-
-          <li>
-            Ren, J., Zhou, H., Zeng, H., Wang, C.K., Huang, J., Qiu, X.,
-            Sui, X., <strong>Li, Q.</strong>, Wu, X., Lin, Z., Lo, J.A.,
-            Maher, K., He, Y., Tang, X., Lam, J., Chen, H., Li, B.,
-            Fisher, D.E., Liu, J. and Wang, X.
-            Spatiotemporally resolved transcriptomics reveals the
-            subcellular RNA kinetic landscape.
-            <a
-              href="https://www.nature.com/articles/s41592-023-01829-8"
-              target="_blank"
-              rel="noopener"><em>Nature Methods</em></a>
-            20, 695–705 (2023).
-            <a
-              href="https://www.nature.com/articles/s41592-023-01829-8"
-              target="_blank"
-              rel="noopener">[Article]</a>
-          </li>
-
-          <li>
-            Lin, Z., Garbern, J.C., Liu, R., <strong>Li, Q.</strong>,
-            Mancheño Juncosa, E., Elwell, H.L., Sokol, M., Aoyama, J.,
-            Deumer, U.S., Hsiao, E., Sheng, H., Lee, R.T. and Liu, J.
-            Tissue-embedded stretchable nanoelectronics reveal
-            endothelial cell-mediated electrical maturation of
-            human 3D cardiac microtissues.
-            <a
-              href="https://www.science.org/doi/10.1126/sciadv.ade8513"
-              target="_blank"
-              rel="noopener"><em>Science Advances</em></a>
-            9(10), eade8513 (2023).
-            <a
-              href="https://www.science.org/doi/10.1126/sciadv.ade8513"
-              target="_blank"
-              rel="noopener">[Article]</a>
-          </li>
-
-        </ol>
-
-      </div>
-
       <p class="all-publications-link">
         <a href="publications.html">
           View all publications →
@@ -769,6 +549,7 @@
 
     </section>
 
+
     <!-- MEET THE TEAM -->
 
     <section class="team-section">
@@ -776,8 +557,8 @@
       <h2>Meet the Team</h2>
 
       <p>
-        Our interdisciplinary team brings together expertise in
-        stem cell biology, bioelectronics, electrophysiology,
+        Our interdisciplinary team brings together expertise
+        in stem cell biology, bioelectronics, electrophysiology,
         spatial transcriptomics, and computational science.
       </p>
 
@@ -788,6 +569,7 @@
       </p>
 
     </section>
+
 
     <!-- JOIN OUR LAB -->
 
@@ -808,33 +590,29 @@
 
     </section>
 
+
     <!-- CONTACT US -->
 
-    <section class="home-cta">
+    <section class="team-section">
 
       <h2>Contact Us</h2>
 
       <p>
-        Interested in our research or potential collaborations?
-        We would be delighted to hear from you.
-      </p>
-
-      <p>
-        <a href="contact.html">
-          Get in touch with the Li Lab →
-        </a>
+        For inquiries about our research, collaborations, or
+        opportunities in the Li Laboratory, please visit our
+        <a href="contact.html">Contact page</a>.
       </p>
 
     </section>
 
   </main>
 
+
   <!-- FOOTER -->
 
-  <footer class="site-footer">
-    <p>© 2026 Qiang Li. All rights reserved.</p>
+  <footer>
+    © Qiang Li
   </footer>
 
 </body>
 </html>
-```
