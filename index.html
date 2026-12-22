@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -26,14 +27,13 @@
       box-sizing: border-box;
     }
 
-
     /* ---------- HERO ---------- */
 
     .home-hero {
       display: grid;
-      grid-template-columns: 1.05fr 0.95fr;
+      grid-template-columns: 0.85fr 1.15fr;
       align-items: center;
-      gap: 2.5rem;
+      gap: 2rem;
       padding: 2.8rem 0 2.4rem;
     }
 
@@ -47,15 +47,20 @@
       margin: 0;
     }
 
+    .home-hero-image {
+      width: 100%;
+      min-width: 0;
+    }
+
     .home-hero-image img {
       display: block;
       width: 100%;
-      height: 330px;
+      height: auto;
+      max-height: 460px;
       object-fit: contain;
       object-position: center;
       border-radius: 10px;
     }
-
 
     /* ---------- SECTION SPACING ---------- */
 
@@ -72,7 +77,6 @@
       line-height: 1.7;
       margin: 0 0 1.4rem;
     }
-
 
     /* ---------- SCIENTIFIC PROGRAMS ---------- */
 
@@ -108,7 +112,6 @@
       margin: 0;
     }
 
-
     /* ---------- FEATURED PUBLICATIONS ---------- */
 
     .publication-grid {
@@ -121,8 +124,6 @@
     .publication-card {
       min-width: 0;
     }
-
-    /* Taller images; preserve journal names at the top */
 
     .publication-image-link {
       display: block;
@@ -168,7 +169,6 @@
       margin-top: 1.2rem;
     }
 
-
     /* ---------- MEET THE TEAM ---------- */
 
     .team-section {
@@ -184,10 +184,7 @@
       line-height: 1.7;
     }
 
-
     /* ---------- JOIN OUR LAB ---------- */
-
-    /* Transparent background: remove white square */
 
     .home-cta {
       background: transparent !important;
@@ -210,13 +207,11 @@
       color: #174f82;
     }
 
-
     /* ---------- FOOTER ---------- */
 
     .site-footer {
       margin-top: 2rem;
     }
-
 
     /* ---------- TABLET ---------- */
 
@@ -228,9 +223,13 @@
 
       .home-hero {
         gap: 1.5rem;
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .home-hero-image img {
+        max-height: 380px;
       }
     }
-
 
     /* ---------- MOBILE ---------- */
 
@@ -241,7 +240,8 @@
       }
 
       .home-hero-image img {
-        height: 240px;
+        height: auto;
+        max-height: none;
       }
 
       .program-grid,
@@ -260,7 +260,6 @@
 
   </style>
 </head>
-
 
 <body>
 
@@ -317,12 +316,11 @@
 
       </div>
 
-
       <div class="home-hero-image">
 
         <img
-          src="Glowing%20Brain%20Organoid%20on%20Neural%20Chip.png"
-          alt="AI-generated visualization of a brain organoid integrated with a neural chip">
+          src="Lab%20graphical%20abstract.png"
+          alt="Li Lab graphical abstract illustrating flexible nanoelectronics, multifunctional mapping, spatial multi-omics, and AI-driven closed-loop modulation">
 
       </div>
 
@@ -339,47 +337,63 @@
         Our research integrates organoid engineering,
         bioelectronics, and disease modeling to develop
         intelligent human organoid systems that deepen our
-        understanding of human tissue developmnet and functional maturation, uncover disease
-        mechanisms, and advance translational medicine.
+        understanding of human tissue development and functional
+        maturation, uncover disease mechanisms, and advance
+        translational medicine.
       </p>
-
 
       <div class="program-grid">
 
         <article class="program-card">
 
           <h3>Organoid Intelligence and Bioelectronics</h3>
+
           <p>
-            Engineering human stem cell-derived organoids integrated bioelectronic systems to study tissue
-            development and functional maturation.
+            Engineering human stem cell-derived organoids integrated
+            with bioelectronic systems to study tissue development
+            and functional maturation.
           </p>
+
         </article>
 
 
         <article class="program-card">
 
           <h3>Multimodal Functional Recording and Mapping</h3>
+
           <p>
-            Integrating flexible nanoelectronics, multimodal functional recordings, and multi-omics profiling to link gene expression with cellular activity and function.
+            Integrating flexible nanoelectronics, multimodal
+            functional recordings, and multi-omics profiling to link
+            gene expression with cellular activity and function.
           </p>
+
         </article>
 
 
         <article class="program-card">
 
           <h3>Real-Time Human Disease Modeling</h3>
+
           <p>
-            Developing human organoid–bioelectronic platforms to investigate disease onset and progression in real time, particularly in neurodegenerative diseases.
+            Developing human organoid–bioelectronic platforms to
+            investigate disease onset and progression in real time,
+            particularly in neurodegenerative diseases.
           </p>
+
         </article>
 
 
         <article class="program-card">
 
           <h3>Translational Cyborg Organoid Medicine</h3>
+
           <p>
-            Integrating human organoid–bioelectronics models, animal studies, and computational approaches to enable closed-loop modulation, accelerate therapeutic discovery, and advance translational medicine.
+            Integrating human organoid–bioelectronics models,
+            animal studies, and computational approaches to enable
+            closed-loop modulation, evaluate therapeutic strategies,
+            and advance translational medicine.
           </p>
+
         </article>
 
       </div>
@@ -395,10 +409,9 @@
 
       <p class="section-intro">
         Selected publications highlighting our advances in
-        organoid engineering, bioelectronics, long-term single-unit electrophysiological recording, and
-        spatial transcriptomics.
+        organoid engineering, bioelectronics, long-term single-unit
+        electrophysiological recording, and spatial transcriptomics.
       </p>
-
 
       <div class="publication-grid">
 
@@ -540,78 +553,4 @@
             <a
               href="https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.202106829"
               target="_blank"
-              rel="noopener">
-              Stretchable mesh nanoelectronics for
-              three-dimensional single-cell chronic
-              electrophysiology from developing brain organoids
-            </a>
-          </h3>
-
-          <p>
-            Le Floch, P.#, Li, Q.#, Lin, Z.#, et al.
-            <em>Advanced Materials</em> 34, 2106829 (2022).
-          </p>
-
-        </article>
-
-      </div>
-
-
-      <p class="all-publications-link">
-        <a href="publications.html">
-          View all publications →
-        </a>
-      </p>
-
-    </section>
-
-
-    <!-- MEET THE TEAM -->
-
-    <section class="team-section">
-
-      <h2>Meet the Team</h2>
-
-      <p>
-        Our interdisciplinary team brings together expertise
-        in stem cell biology, bioelectronics, electrophysiology,
-        spatial transcriptoimcs, and computational science.
-      </p>
-
-      <p>
-        <a href="lab-members.html">
-          Meet our laboratory members →
-        </a>
-      </p>
-
-    </section>
-
-
-    <!-- JOIN OUR LAB -->
-
-    <section class="home-cta">
-
-      <h2>Join Our Lab</h2>
-
-      <p>
-        We welcome highly motivated researchers and trainees to join our interdisciplinary research environment, bringing together stem cell biology, bioelectronics, electrophysiology, spatial transcriptomics, and computational science.
-      </p>
-
-      <a href="join-us.html">
-        Explore opportunities →
-      </a>
-
-    </section>
-
-  </main>
-
-
-  <!-- FOOTER -->
-
-  <footer class="site-footer">
-    <p>© Qiang Li</p>
-  </footer>
-
-
-</body>
-</html>
+              rel
